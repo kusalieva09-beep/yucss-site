@@ -206,7 +206,7 @@ a {
 .about-section {
   background:
     linear-gradient(rgba(32, 61, 86, 0.55), rgba(32, 61, 86, 0.55)),
-    url("../ПП08.01_Кусалиева_ИСП-3209/images/about-bg.png");
+    url("./images/about-bg.png");
 
   background-size: cover;
   background-position: center;
